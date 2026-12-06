@@ -33,6 +33,9 @@ build/
 ### VS Code ###
 .vscode/
 
+### Database backups ###
+/backups/
+
 ### Environment / secrets ###
 .env
 application-local.properties
